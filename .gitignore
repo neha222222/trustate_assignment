@@ -1,0 +1,30 @@
+# Large dataset (too large for GitHub)
+truestate_assignment_dataset.csv
+
+# Keep sample dataset for demo
+!sample_dataset.csv
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
